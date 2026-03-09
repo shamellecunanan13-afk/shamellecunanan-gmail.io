@@ -1,1 +1,0 @@
-# shamellecunanan-gmail.io
